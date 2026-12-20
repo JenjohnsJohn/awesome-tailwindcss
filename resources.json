@@ -1,0 +1,18 @@
+[
+  {
+    "name": "tailwindcss.com/docs",
+    "url": "https://tailwindcss.com/docs"
+  },
+  {
+    "name": "play.tailwindcss.com",
+    "url": "https://play.tailwindcss.com/"
+  },
+  {
+    "name": "tailwindlabs/tailwindcss",
+    "url": "https://github.com/tailwindlabs/tailwindcss"
+  },
+  {
+    "name": "tailwindlabs/prettier-plugin-tailwindcss",
+    "url": "https://github.com/tailwindlabs/prettier-plugin-tailwindcss"
+  }
+]
